@@ -9,7 +9,7 @@ import os
 #db_url = "postgresql://postgres:pass@localhost:5432/Inventory"
 DATABASE_URL = os.getenv(
     "DATABASE_URL",
-    "postgresql://postgres:pass@postgres:5432/Inventory"
+    "postgresql://postgres:CHANGE_ME@postgres:5432/Inventory"
 )
 engine = create_engine(DATABASE_URL) #create a connection between Python and the database.
 SessionLocal = sessionmaker(autocommit=False, autoflush=False, bind = engine) #This creates database sessions.
