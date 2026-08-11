@@ -4,7 +4,7 @@ import "./App.css";
 import TaglineSection from "./TaglineSection";
 
 const api = axios.create({
-  baseURL: "http://localhost:8080",  // Changed from 8000 to 8080
+  baseURL: process.env.REACT_APP_API_URL || "http://localhost:8000",  // Changed from 8000 to 8080
 });
 
 function App() {

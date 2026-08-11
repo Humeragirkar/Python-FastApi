@@ -14,13 +14,13 @@ spec:
     spec:
       containers:
       - name: frontend
-        image: humera07/fastapi-python-frontend:latest
+        image: humera07/fastapi-python-frontend:v2
         imagePullPolicy: Always
         ports:
         - containerPort: 3000
         env:
         - name: REACT_APP_API_URL
-          value: http://backend:8000
+          value: "http://abde225a23224447ab365441eaaeb0bf-1153517745.ap-south-1.elb.amazonaws.com:8000"
         resources:
           requests:
             memory: "256Mi"

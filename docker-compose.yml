@@ -19,9 +19,13 @@ services:
   backend:
     image: humera07/fastapi-python-backend:latest
     container_name: backend
+    restart: always
 
     ports:
       - "8000:8000"
+
+    environment:
+      DATABASE_URL: postgresql://postgres:humera@postgres:5432/Inventory
 
     depends_on:
       - postgres
@@ -29,6 +33,7 @@ services:
   frontend:
     image: humera07/fastapi-python-frontend:latest
     container_name: frontend
+    restart: always
 
     ports:
       - "3000:3000"
